@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="Si">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>بوابة معاملاتي | التسجيل وحجز موعد</title>
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <p class="gate">🏛️بوابة معاملاتي</p>
+            <a href="IndexFirstPage.html">الرئيسية</a>
+            <a href="second.html">دليل المعاملات</a>
+            <a href="S.html" class="active">التسجيل و حجز موعد</a>
+        </nav>
+
+    </header>
+    <h1>إنشاء حساب مواطن وحجز موعد</h1>
+    <h4>يرجى تعبئة الحقول بدقة؛ سيتم التحقق من البيانات تلقائياً قبل إرسال الطلب.</h4>
+    <form name="sign">
+        <div class="form-group">
+            <label for="name">الاسم الثلاثي الكامل</label>
+            <br>
+            <input type="text" id="name" required name="name" placeholder=" أحمد محمد الأحمد" />
+            <br>
+            <br>
+            <label for="nid">الرقم الوطني:</label><br>
+            <input type="text" id="nid" name="national_id" placeholder="04xxxxxxxxx" inputmode="numeric"
+                pattern="04[0-9]{9}" maxlength="11" title="يجب أن يبدأ الرقم الوطني بـ 04 ويتكون من 11 رقماً" required>
+            <br>
+            <br>
+            <label for="email">البريد الإلكتروني</label>
+            <br>
+            <input type="email" required placeholder="name@gmail.com" name="email" id="email" />
+            <br>
+            <br>
+            <label for="phone">رقم الهاتف</label>
+            <br>
+            <input type="text" id="phone" required placeholder="09xxxxxxxx" minlength="10" maxlength="10"
+                title="يرجى ادخال رقم هاتف صالح " pattern="09[0-9]{8}" name="phone" />
+            <br>
+            <br>
+            <label for="password">كلمة المرور (8 أحرف على الأقل) </label>
+            <br>
+            <input type="password" required placeholder="********" minlength="8" name="password" id="password" />
+            <br>
+            <br>
+            <label for="s">اختر الدائرة الحكومية المطلوبة</label>
+            <br>
+            <select id="s" name="department" required>
+                <option selected>--اختر الدائرة من القائمة--</option>
+                <option>مديرية الاحوال المدنية (السجل المدني)</option>
+                <option>فرع السجل العدلي (غير محكوم)</option>
+                <option>ادارة الهجرة و الجوازات</option>
+                <option>مديرية المصالح العقارية</option>
+
+            </select>
+        </div>
+        <br>
+        <br>
+       <div class="checkbox-group">
+  <input type="checkbox" id="reminder" name="reminder">
+  <label for="reminder">أرغب باستلام تذكير بموعدي عبر البريد الإلكتروني</label>
+
+  <input type="checkbox" required id="agree" name="agree">
+  <label for="agree">أقر بصحة البيانات المدخلة وأوافق على شروط استخدام البوابة</label>
+</div>
+
+        <button type="submit" class="sub">تأكيد التسجيل و حجز الموعد</button>
+    </form>
+
+    <footer>
+        <div class="footer">
+            <p>&copy; 2026 بوابة معاملاتي للخدمات الحكومية الرقمية - جميع الحقوق محفوظة</p>
+            <div class="footer-links">
+                <a href="IndexFirstPage.html">الرئيسية</a>
+                <span>|</span>
+                <a href="second.html">دليل المعاملات</a>
+                <span>|</span>
+                <a href="S.html">التسجيل وحجز موعد</a>
+                <span>|</span>
+                <a href="#">العودة للأعلى ↑</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

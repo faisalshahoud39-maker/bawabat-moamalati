@@ -1,0 +1,578 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  direction: rtl;
+  background-color: #ffffff;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+
+/* ==================== 1. شريط التنقل (Header & Nav) ==================== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;/*افضلية الظهور فوق جميع العناصر ثناء التمرير*/
+  background-color: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+/* الشعار على اليمين ودفع الروابط لليسار */
+.nav .gate {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1b3668;
+  margin-left: auto;
+  /* يدفع باقي الروابط إلى أقصى اليسار */
+}
+
+.nav a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+/* تمييز الصفحة المفتوحة حالياً */
+.nav a.active {
+  background-color: #e2e8f0;
+  color: #1b3668;
+}
+
+.nav a:hover {
+  background-color: #f1f5f9;
+  color: #1b3668;
+}
+
+/* ==================== 2. القسم الرئيسي (Hero / Definition) ==================== */
+section.Definition {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.Definition .text {
+  flex: 1.2;
+}
+
+/* الشارة الصغيرة في الأعلى "الخدمات الحكومية الرقمية" */
+.Definition .text p:first-of-type {
+  display: inline-block;
+  background-color: #e8effa;
+  color: #1b3668;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+/* العنوان الرئيسي الكبير */
+.Definition .text h1 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1b3668;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+/* الفقرة الوصفية تحت العنوان */
+.Definition .text p:last-of-type {
+  font-size: 20px;
+  color: #64748b;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.Definition .text br {
+  display: none;
+}
+
+/* تنسيق الأزرار */
+.Definition .btn-primary {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 12px 26px;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+/* الزر الأول (الأزرق الغامق) */
+.Definition .btn-primary:first-of-type {
+  background-color: #1b3668;
+  color: #ffffff;
+  border: 2px solid #1b3668;
+  margin-left: 12px;
+}
+
+.Definition .btn-primary:first-of-type:hover {
+  background-color: #13274c;
+}
+
+/* الزر الثاني (الأبيض بإطار كحلي) */
+.Definition .btn-primary:last-of-type {
+  background-color: #ffffff;
+  color: #1b3668;
+  border: 1.5px solid #1b3668;
+}
+
+.Definition .btn-primary:last-of-type:hover {
+  background-color: #f8fafc;
+}
+
+/* الصورة على اليسار */
+.Definition .image {
+  flex: 1;
+  text-align: left;
+}
+
+.Definition .image img {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  border-radius: 16px;
+}
+
+/* إخفاء الخط الفاصل <hr> واستبداله بخلفية القسم التالي */
+main hr {
+  display: none;
+}
+
+/* ==================== 3. قسم لماذا تستخدم بوابة معاملاتي ==================== */
+section.wh {
+  background-color: #f8fafc;
+  padding: 70px 40px 90px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  border-top: 1px solid #f1f5f9;
+}
+
+/* جعل العنوان يأخذ العرض الكامل ويستقر في المنتصف */
+section.wh h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #1b3668;
+  margin-bottom: 25px;
+}
+
+/* إخفاء وسوم <br> الزائدة داخل القسم */
+section.wh br {
+  display: none;
+}
+
+/* ضبط عرض البطاقات في المنتصف مثل الصورة الثانية */
+.why1,
+.why2,
+.why3 {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 35px 28px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  transition: transform 0.3s;
+}
+
+.why1:hover,
+.why2:hover,
+.why3:hover {
+  transform: translateY(-5px);
+}
+
+.why1 h4,
+.why2 h4,
+.why3 h4 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1b3668;
+  margin-bottom: 14px;
+}
+
+.why1 p,
+.why2 p,
+.why3 p {
+  font-size: 16.5px;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* ==================== 4. الفوتر (Footer) ==================== */
+footer {
+  background-color: #1b3668;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 15px;
+  width: 100%;
+}
+
+footer .footer p {
+  font-size: 15px;
+  color: #e2e8f0;
+  margin-bottom: 12px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-links a {
+  color: #93c5fd;
+  /* أزرق سماوي فاتح واضح فوق الخلفية الكحلية */
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-links span {
+  color: #64748b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==================== 5. التجاوب مع الشاشات الصغيرة (Responsive) ==================== */
+@media (max-width: 900px) {
+  section.Definition {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .Definition .image {
+    text-align: center;
+  }
+
+  section.wh {
+    grid-template-columns: 1fr;
+    padding: 50px 20px;
+  }
+}
+/* ==================== تنسيق صفحة دليل المعاملات (second.html) ==================== */
+
+/* خلفية الصفحة الرمادية الفاتحة */
+body {
+  background-color: #f8fafc;
+}
+
+/* 1. البانر الكحلي العلوي (رأس الصفحة) */
+.head-of-page {
+  background-color: #1b3668;
+  color: #ffffff;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.head-of-page h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.head-of-page p {
+  font-size: 16px;
+  color: #e2e8f0;
+  margin: 0;
+}
+
+/* 2. حاوية البطاقات (3 أعمدة في الصف) */
+.cards {
+  max-width: 1200px;
+  margin: 50px auto 70px;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* 3. تصميم كل بطاقة (article) */
+.cards article {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 28px 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* محاذاة الشارة والعنوان لليمين */
+   transition: transform 0.3s ease;
+}
+
+.cards article:hover {
+  transform: translateY(-4px);
+}
+
+.cards article br {
+  display: none;
+}
+
+/* الشارة الخضراء الفاتحة في أعلى البطاقة */
+.cards article .titlee {
+  display: inline-block;
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+/* عنوان المعاملة */
+.cards article h3 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #1b3668;
+  margin-bottom: 16px;
+}
+
+/* قائمة الأوراق المطلوبة */
+.cards article ul {
+  padding-right: 20px;
+  margin-bottom: 25px;
+  color: #64748b;
+  font-size: 14.5px;
+  line-height: 1.9;
+}
+
+.cards article ul li {
+  margin-bottom: 4px;
+}
+
+/* زر الحجز الكحلي بعرض البطاقة الكامل في الأسفل */
+.cards article a.booking {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: #1b3668;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 12px 0;
+  border-radius: 8px;
+  margin-top: auto;
+}
+
+.cards article a.booking:hover {
+  background-color: #13274c;
+}
+
+/* 4. الفوتر (يعمل مع div.footer في هذه الصفحة أيضاً) */
+body.footer {
+  background-color: #1b3668;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 20px 15px;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* ==================== التجاوب مع الشاشات الصغيرة ==================== */
+@media (max-width: 950px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==================== تنسيق صفحة التسجيل وحجز موعد (S.html) ==================== */
+
+html.Si body {
+  background-color: #f8fafc;
+}
+
+html.Si form br {
+  display: none;
+}
+
+/* 1. دمج العنوان الرئيسي والوصف والفورم داخل بطاقة بيضاء واحدة في المنتصف */
+html.Si h1,
+html.Si h4,
+html.Si form {
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ffffff;
+  border-left: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+}
+
+/* الجزء العلوي للبطاقة (العنوان) */
+html.Si h1 {
+  margin-top: 50px;
+  padding: 40px 40px 10px;
+  border-top: 1px solid #e2e8f0;
+  border-radius: 16px 16px 0 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #1b3668;
+  text-align:center;
+}
+
+/* الوصف تحت العنوان مباشرة */
+html.Si h4 {
+  padding: 0 40px 28px;
+  margin-bottom: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748b;
+  text-align: center;
+}
+
+html.Si form {
+  padding: 0 40px 45px;
+  margin-top: -2px;
+  margin-bottom: 60px;
+  overflow: hidden;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+}
+
+/* 2. تسميات الحقول (Labels) */
+html.Si .form-group label {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+  margin-top: 18px;
+  text-align: right;
+}
+
+/* إضافة نجمة حمراء تلقائياً بعد الحقول الإجبارية كما في الصورة */
+html.Si .form-group label::after {
+  content: " *";
+  color: #ef4444;
+}
+
+/* 3. حقول الإدخال والقائمة المنسدلة (Inputs & Select) */
+html.Si .form-group input,
+html.Si .form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  font-family: inherit;
+  font-size: 14.5px;
+  color: #1e293b;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+html.Si .form-group input::placeholder {
+  color: #94a3b8;
+}
+
+/* تغيير لون الإطار عند الضغط داخل الحقل */
+html.Si .form-group input:focus,
+html.Si .form-group select:focus {
+  background-color: #ffffff;
+  border-color: #1b3668;
+  box-shadow: 0 0 0 3px rgba(27, 54, 104, 0.1);
+}
+/* 4. صناديق الاختيار (Checkboxes) */
+html.Si .checkbox-group {
+  margin-top: 22px;
+  margin-bottom: 26px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px 10px;
+}
+
+html.Si .checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #1b3668;
+  cursor: pointer;
+}
+
+html.Si .checkbox-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  text-align: right;
+}
+
+html.Si .checkbox-group label[for="agree"]::after {
+  content: " *";
+  color: #ef4444;
+}
+
+/* 5. زر الإرسال الكحلي (Submit Button) */
+html.Si button.sub {
+  width: 100%;
+  background-color: #1b3668;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+html.Si button.sub:hover {
+  background-color: #13274c;
+}
+
+/* التجاوب مع شاشة الموبايل */
+@media (max-width: 650px) {
+
+  html.Si h1,
+  html.Si h4,
+  html.Si form[name="sign"] {
+    margin-left: 15px;
+    margin-right: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
