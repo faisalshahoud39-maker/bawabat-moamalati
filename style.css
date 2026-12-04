@@ -575,4 +575,36 @@ html.Si button.sub:hover {
     padding-left: 20px;
     padding-right: 20px;
   }
+
+  @media (max-width: 650px) {
+  /* 1. إصلاح الهيدر في الجوال لمنع تمدد الصفحة أفقياً */
+  .nav {
+    padding: 12px 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .nav a {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+
+  /* 2. ضبط بطاقة التسجيل والحقول لتتناسب مع عرض الجوال */
+  html.Si h1,
+  html.Si h4,
+  html.Si form[name="sign"] {
+    max-width: 100%;
+    margin-left: 12px;
+    margin-right: 12px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  html.Si h1 {
+    font-size: 22px;
+    padding-top: 25px;
+  }
+}
+
 }
